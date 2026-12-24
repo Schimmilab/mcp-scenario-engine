@@ -27,7 +27,7 @@ jobs:
         password: ${{ secrets.GITHUB_TOKEN }}
 
     - id: meta
-      uses: docker/metadata-action@v5.10.0
+      uses: docker/metadata-action@v6.2.0
       with:
         images: ghcr.io/schimmilab/mcp-scenario-engine
         tags: |
